@@ -5,9 +5,7 @@
 ![PyTorch 2.7.1](https://img.shields.io/badge/PyTorch-2.7.1-EE4C2C)
 [![RoboTwin 2.0](https://img.shields.io/badge/RoboTwin-2.0-27856A)](https://robotwin-platform.github.io/)
 
-PyTorch implementation of **RoboFL** for federated training and simulation
-evaluation on **RoboTwin 2.0**, built on InternVLA-A1-3B. This repository covers
-the RoboTwin pipeline; it does not include the paper's RLBench or real-robot pipelines.
+<img src="robofl.png"/>
 
 ## Overview
 
@@ -17,21 +15,6 @@ Distillation (FARD)** transfers routing signals from the understanding and
 generation branches to the action branch. **Path-Consensus Expert Aggregation
 (PCEA)** uses routing evidence across all three branches to weight complete
 LoRA updates rather than averaging their factors separately.
-
-```mermaid
-flowchart LR
-    C[Client LoRA training] -->|Client adapters| S[Server expert assembly and FARD]
-    S -->|Routing evidence| A[Complete-update aggregation with PCEA]
-    A --> R[Personalized client updates]
-    R --> C
-```
-
-| Component | Code |
-| --- | --- |
-| Federated training and redistribution | [`lerobot_fl_robotwin.py`](src/lerobot/scripts/lerobot_fl_robotwin.py) |
-| FARD and action routing | [`modeling_internvla_a1.py`](src/lerobot/policies/InternVLA_A1_3B/modeling_internvla_a1.py) |
-| PCEA and complete-update aggregation | [`robofl_utils.py`](src/lerobot/utils/robofl_utils.py), [`robofl_weight_mapping.py`](src/lerobot/utils/robofl_weight_mapping.py) |
-| RoboTwin evaluation | [`evaluation/RoboTwin/`](evaluation/RoboTwin/) |
 
 ## Installation
 
