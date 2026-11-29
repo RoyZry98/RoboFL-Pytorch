@@ -1,0 +1,14 @@
+RoboFL-Pytorch includes and adapts software from the following projects.
+Per-file copyright and license notices remain applicable.
+
+- InternVLA-A1: https://github.com/InternRobotics/InternVLA-A1
+  The upstream package credits Junhao Cai and Jia Zeng. See LICENSE for
+  InternVLA-A1's Creative Commons Attribution-NonCommercial-ShareAlike 4.0 terms.
+- LeRobot: https://github.com/huggingface/lerobot
+- PEFT: https://github.com/huggingface/peft
+- Transformers/Qwen3-VL: https://github.com/huggingface/transformers
+- Cosmos Tokenizer: https://github.com/NVIDIA/Cosmos-Tokenizer
+  Apache 2.0 terms for Apache-licensed components: LICENSES/Apache-2.0.txt.
+- RoboTwin: https://github.com/RoboTwin-Platform/RoboTwin
+  The bundled simulator retains its MIT license in third_party/RoboTwin/LICENSE.
+  Separately downloaded models, datasets, and assets retain their own terms.
