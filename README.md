@@ -75,14 +75,7 @@ If `DATASET_REPO_ID` is unset, the launcher discovers `robotwin/**/meta/info.jso
 under `DATASET_ROOT` and keeps datasets with a `videos` directory. Otherwise,
 pass a space-separated list of dataset IDs relative to `DATASET_ROOT`.
 `FL_PARTITION=by_category` is the default; `FL_PARTITION=robofl_category` selects
-the fixed 43-client-task / 7-server-task split. WandB is off by default.
-
-| Variant | `ENABLE_FARD` | `ENABLE_PCEA` |
-| --- | --- | --- |
-| RoboFL (default) | `true` | `true` |
-| FARD only | `true` | `false` |
-| PCEA only | `false` | `true` |
-| Both disabled | `false` | `false` |
+the client-task / server-task split. WandB is off by default.
 
 Disabling PCEA uses uniform aggregation in the same complete-update space.
 The state projection is averaged separately. Each training run records its
