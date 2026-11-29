@@ -127,10 +127,3 @@ PYTHONPATH="$PWD/third_party/peft:$PWD/src${PYTHONPATH:+:$PYTHONPATH}" \
   year    = {2026}
 }
 ```
-
-## License
-
-See [NOTICE](NOTICE) for upstream sources and component licenses. The
-[InternVLA-A1 license](LICENSE), [Apache 2.0 license](LICENSES/Apache-2.0.txt),
-and [RoboTwin license](third_party/RoboTwin/LICENSE) are included with their
-respective components. Downloaded models, datasets, and assets have their own terms.
